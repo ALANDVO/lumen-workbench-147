@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "current_feature": "plan-executor",
+  "features": [
+    {
+      "id": "plan-executor",
+      "title": "Plan Executor Skill",
+      "status": "done",
+      "acceptance": [
+        "Can parse a YAML plan file with tasks",
+        "Can execute tasks sequentially",
+        "Records pass/fail results in ledger, not just duration_ms",
+        "Supports --dry-run mode for preview",
+        "CLI interface: lumen plan execute <plan-file>"
+      ],
+      "implementation": [
+        "skills/brainstorming/executor.py",
+        "skills/brainstorming/scripts/task-done"
+      ],
+      "tests": [
+        "tests/test_executor.py"
+      ]
+    }
+  ]
+}
