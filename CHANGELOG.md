@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.2.0 — work-in-progress checkpoint
+
+Partial code published for continued development. Known issues: STATUS.md.
+
+## 1.1.1 — work-in-progress checkpoint
+
+### Fixed
+- `skills/brainstorming/scripts/task-done`: Fixed `--` separator handling so it doesn't appear in ledger line command display; `--` is now properly stripped before capturing the command arguments
+
 ## 1.1.0 — work-in-progress checkpoint
 
 Partial code published for continued development. Known issues: STATUS.md.
@@ -23,6 +32,7 @@ Partial code published for continued development. Known issues: STATUS.md.
 
 ### Fixed
 - Issue #2342: `task-done` no longer records `# duration_ms` as the test result for `node --test` runs; instead records `-> pass` or `-> fail` based on actual exit code
+- `skills/brainstorming/scripts/task-done`: Fixed `--` separator handling so it doesn't appear in ledger line command display; `--` is now properly stripped before capturing the command arguments
 
 ### Tests
 - `tests/test_executor.py`: 5 unit tests, all passing
