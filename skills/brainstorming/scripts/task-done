@@ -48,8 +48,9 @@ if [ ${#COMMAND[@]} -gt 0 ]; then
         shift
     fi
     if [ ${#COMMAND[@]} -gt 0 ]; then
+        # Fix: use bash -c to properly handle shell builtins like 'exit'
         set +e
-        "${@}"
+        bash -c "${COMMAND[*]}"
         EXIT_CODE=$?
         set -e
     fi
