@@ -1,8 +1,13 @@
 # Changelog
 
-## 1.2.0 — work-in-progress checkpoint
+## 1.3.0 — work-in-progress checkpoint
 
 Partial code published for continued development. Known issues: STATUS.md.
+
+## 1.2.0 — work-in-progress checkpoint
+
+### Fixed
+- `skills/brainstorming/scripts/task-done`: Fixed shell builtin handling so commands like `exit 0` and `exit 1` are properly executed and their exit codes are correctly recorded as pass/fail instead of "command not found" / fail
 
 ## 1.1.1 — work-in-progress checkpoint
 
